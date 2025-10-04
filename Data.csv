@@ -1,0 +1,9 @@
+age,income,gender,city,target
+25.0,50000.0,M,Jakarta,1
+30.0,60000.0,F,Bandung,0
+35.0,,M,Jakarta,1
+,45000.0,F,,0
+40.0,80000.0,,Surabaya,1
+28.0,,M,Bandung,0
+,52000.0,F,Jakarta,0
+50.0,75000.0,M,Surabaya,1
